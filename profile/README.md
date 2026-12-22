@@ -11,12 +11,33 @@
 | [Blatmetro DOS](https://github.com/Blatmetro-DOS-and-OS/Blatmetro-DOS) | DOS-подобная операционная система на Rust | 🔒 Закрытый |
 | [BlatmetroOS](https://github.com/Blatmetro-DOS-and-OS/BlatmetroOS) | Экспериментальная собственная ОС | 🔒 Закрытый |
 | [BlatFS](https://github.com/Blatmetro-DOS-and-OS/BlatFS) | Разработка собственной файловой системы | 🔒 Закрытый |
-| [Blatmetro Browser](https://github.com/Blatmetro/Blatmetro-Browser-Chromium) | Браузер на базе Chromium | 🌐 Открытый |
+| [Blatmetro Browser](https://github.com/Blatmetro-DOS-and-OS/Blatmetro-Browser-Chromium) | Браузер на базе Chromium | 🌐 Открытый |
 | [МИ Linux](https://github.com/Blatmetro-DOS-and-OS/MI_Linux) | Linux-проект | 🔒 Закрытый |
 | [Blatmetro Linux](https://github.com/Blatmetro-DOS-and-OS/Blatmetro_Linux) | Сборка Linux | 🔒 Закрытый |
 | [Blatmetro Linux DEB](https://github.com/Blatmetro-DOS-and-OS/Blatmetro_Linux_DEB) | DEB-сборка | 🔒 Закрытый |
 
 > Доступность указана по текущим настройкам видимости репозиториев GitHub. Закрытые репозитории доступны только пользователям с разрешением.
+
+## 🧱 Архитектура Blatmetro DOS
+
+Blatmetro DOS разделён на отдельные компоненты, каждый из которых разрабатывается в собственном репозитории:
+
+| Компонент | Репозиторий | Назначение |
+|---|---|---|
+| Операционная система | [Blatmetro-DOS](https://github.com/Blatmetro-DOS-and-OS/Blatmetro-DOS) | Основной проект DOS |
+| Загрузчик | [BlatLoaderDOS](https://github.com/Blatmetro-DOS-and-OS/BlatLoaderDOS) | Загрузка и начальный запуск Blatmetro DOS |
+| Ядро | [-BlatKernelDOS](https://github.com/Blatmetro-DOS-and-OS/-BlatKernelDOS) | Ядро операционной системы Blatmetro DOS |
+| Файловая система | [BlatFS](https://github.com/Blatmetro-DOS-and-OS/BlatFS) | Собственная файловая система |
+
+## 🖥️ Архитектура BlatmetroOS
+
+BlatmetroOS — отдельный проект полноценной операционной системы. Его компоненты находятся в самостоятельных репозиториях:
+
+| Компонент | Репозиторий | Назначение |
+|---|---|---|
+| Операционная система | [BlatmetroOS](https://github.com/Blatmetro-DOS-and-OS/BlatmetroOS) | Основной проект ОС |
+| Загрузчик | [BlatLoader](https://github.com/Blatmetro-DOS-and-OS/BlatLoader) | Загрузчик BlatmetroOS |
+| Ядро | [-BlatKernel](https://github.com/Blatmetro-DOS-and-OS/-BlatKernel) | Ядро BlatmetroOS |
 
 ## 🤖 Искусственный интеллект в разработке
 
@@ -25,6 +46,7 @@
 ## 🧩 Направления разработки
 
 - Операционные системы и загрузчики
+- Ядра операционных систем
 - Файловые системы
 - Браузерные технологии
 - Linux-сборки и программные инструменты

@@ -26,7 +26,7 @@ Blatmetro DOS разделён на отдельные компоненты, к�
 |---|---|---|
 | Операционная система | [Blatmetro-DOS](https://github.com/Blatmetro-DOS-and-OS/Blatmetro-DOS) | Основной проект DOS |
 | Загрузчик | [BlatLoaderDOS](https://github.com/Blatmetro-DOS-and-OS/BlatLoaderDOS) | Загрузка и начальный запуск Blatmetro DOS |
-| Ядро | [-BlatKernelDOS](https://github.com/Blatmetro-DOS-and-OS/-BlatKernelDOS) | Ядро операционной системы Blatmetro DOS |
+| Ядро | [BlatKernelDOS](https://github.com/Blatmetro-DOS-and-OS/-BlatKernelDOS) | Ядро операционной системы Blatmetro DOS |
 | Файловая система | [BlatFS](https://github.com/Blatmetro-DOS-and-OS/BlatFS) | Собственная файловая система |
 
 ## 🖥️ Архитектура BlatmetroOS

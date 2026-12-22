@@ -6,15 +6,17 @@
 
 ## 🚀 Проекты
 
-| Проект | Описание |
-|---|---|
-| [Blatmetro DOS](https://github.com/Blatmetro-DOS-and-OS/Blatmetro-DOS) | DOS-подобная операционная система на Rust |
-| [BlatmetroOS](https://github.com/Blatmetro-DOS-and-OS/BlatmetroOS) | Экспериментальная собственная ОС |
-| [BlatFS](https://github.com/Blatmetro-DOS-and-OS/BlatFS) | Разработка собственной файловой системы |
-| [Blatmetro Browser](https://github.com/Blatmetro-DOS-and-OS/Blatmetro-Browser-Chromium) | Браузер на базе Chromium |
-| [МИ Linux](https://github.com/Blatmetro-DOS-and-OS/MI_Linux) | Linux-проект |
-| [Blatmetro Linux](https://github.com/Blatmetro-DOS-and-OS/Blatmetro_Linux) | Сборка Linux |
-| [Blatmetro Linux DEB](https://github.com/Blatmetro-DOS-and-OS/Blatmetro_Linux_DEB) | DEB-сборка |
+| Проект | Описание | Доступность |
+|---|---|---|
+| [Blatmetro DOS](https://github.com/Blatmetro-DOS-and-OS/Blatmetro-DOS) | DOS-подобная операционная система на Rust | 🔒 Закрытый |
+| [BlatmetroOS](https://github.com/Blatmetro-DOS-and-OS/BlatmetroOS) | Экспериментальная собственная ОС | 🔒 Закрытый |
+| [BlatFS](https://github.com/Blatmetro-DOS-and-OS/BlatFS) | Разработка собственной файловой системы | 🔒 Закрытый |
+| [Blatmetro Browser](https://github.com/Blatmetro/Blatmetro-Browser-Chromium) | Браузер на базе Chromium | 🌐 Открытый |
+| [МИ Linux](https://github.com/Blatmetro-DOS-and-OS/MI_Linux) | Linux-проект | 🔒 Закрытый |
+| [Blatmetro Linux](https://github.com/Blatmetro-DOS-and-OS/Blatmetro_Linux) | Сборка Linux | 🔒 Закрытый |
+| [Blatmetro Linux DEB](https://github.com/Blatmetro-DOS-and-OS/Blatmetro_Linux_DEB) | DEB-сборка | 🔒 Закрытый |
+
+> Доступность указана по текущим настройкам видимости репозиториев GitHub. Закрытые репозитории доступны только пользователям с разрешением.
 
 ## 🧩 Направления разработки
 

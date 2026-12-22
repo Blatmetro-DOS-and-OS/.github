@@ -37,7 +37,7 @@ BlatmetroOS — отдельный проект полноценной опер�
 |---|---|---|
 | Операционная система | [BlatmetroOS](https://github.com/Blatmetro-DOS-and-OS/BlatmetroOS) | Основной проект ОС |
 | Загрузчик | [BlatLoader](https://github.com/Blatmetro-DOS-and-OS/BlatLoader) | Загрузчик BlatmetroOS |
-| Ядро | [-BlatKernel](https://github.com/Blatmetro-DOS-and-OS/-BlatKernel) | Ядро BlatmetroOS |
+| Ядро | [BlatKernel](https://github.com/Blatmetro-DOS-and-OS/-BlatKernel) | Ядро BlatmetroOS |
 
 ## 🤖 Искусственный интеллект в разработке
 

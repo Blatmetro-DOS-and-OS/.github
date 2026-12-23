@@ -15,6 +15,7 @@
 | [МИ Linux](https://github.com/Blatmetro-DOS-and-OS/MI_Linux) | Linux-проект | 🔒 Закрытый |
 | [Blatmetro Linux](https://github.com/Blatmetro-DOS-and-OS/Blatmetro_Linux) | Сборка Linux | 🔒 Закрытый |
 | [Blatmetro Linux DEB](https://github.com/Blatmetro-DOS-and-OS/Blatmetro_Linux_DEB) | DEB-сборка | 🔒 Закрытый |
+| Blatmetro NextBot Framework | Модульный фреймворк на GLua для создания NextBot в Garry's Mod | 🚧 В разработке |
 
 > Доступность указана по текущим настройкам видимости репозиториев GitHub. Закрытые репозитории доступны только пользователям с разрешением.
 
@@ -50,11 +51,12 @@ BlatmetroOS — отдельный проект полноценной опер�
 - Ядра операционных систем
 - Файловые системы
 - Браузерные технологии
+- Игровые технологии и модификации Garry's Mod
 - Linux-сборки и программные инструменты
 
 ## 🛠️ Технологии
 
-Rust · Assembly · C · C++ · C# · Linux
+Rust · Assembly · C · C++ · C# · GLua · Linux
 
 ## 🤝 Участие
 

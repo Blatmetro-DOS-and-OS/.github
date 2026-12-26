@@ -64,7 +64,7 @@ BlatmetroOS — отдельный проект полноценной опер�
 
 ## 🛠️ Технологии
 
-Rust · Assembly · C · C++ · C# · GLua · Linux
+Rust · Assembly · C · C++ · C# · GLua · Linux · Go · JavaScript · XHTML · CSS · SVG · Python · Gecko · XPCOM
 
 ## 🤝 Участие
 

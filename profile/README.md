@@ -23,7 +23,7 @@
 | [МИ Linux](https://github.com/Blatmetro-DOS-and-OS/MI_Linux) | Linux-проект | 🔒 Закрытый | Не определена | Пока не планируется |
 | [Blatmetro Linux](https://github.com/Blatmetro-DOS-and-OS/Blatmetro_Linux) | Сборка Linux | 🔒 Закрытый | Не определена | Пока не планируется |
 | [Blatmetro Linux DEB](https://github.com/Blatmetro-DOS-and-OS/Blatmetro_Linux_DEB) | DEB-сборка | 🔒 Закрытый | Не определена | Пока не планируется |
-| Blatmetro NextBot Framework | Модульный фреймворк на GLua для создания NextBot в Garry's Mod | 🔒 Закрытый | Не определена | Пока не планируется |
+| Blatmetro NextBot Framework | Модульный фреймворк на GLua для создания NextBot в Garry's Mod | 🔒 Закрытый | Не определена | 🚧 В разработке |
 
 > Доступность указана по текущим настройкам видимости репозиториев GitHub. Закрытые репозитории доступны только пользователям с разрешением.
 

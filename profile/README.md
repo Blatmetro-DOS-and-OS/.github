@@ -6,23 +6,24 @@
 
 ## 🚀 Проекты
 
-| Проект | Описание | Доступность |
-|---|---|---|
-| [Blatmetro DOS](https://github.com/Blatmetro-DOS-and-OS/Blatmetro-DOS) | DOS-подобная операционная система на Rust | 🔒 Закрытый |
-| [BlatmetroOS](https://github.com/Blatmetro-DOS-and-OS/BlatmetroOS) | Экспериментальная собственная ОС | 🔒 Закрытый |
-| [BlatFS](https://github.com/Blatmetro-DOS-and-OS/BlatFS) | Разработка собственной файловой системы | 🔒 Закрытый |
-| [Браузеры](#браузеры) | Blatmetro Browser на Chromium и Gecko | 🌐 Открытые |
-| [МИ Linux](https://github.com/Blatmetro-DOS-and-OS/MI_Linux) | Linux-проект | 🔒 Закрытый |
-| [Blatmetro Linux](https://github.com/Blatmetro-DOS-and-OS/Blatmetro_Linux) | Сборка Linux | 🔒 Закрытый |
-| [Blatmetro Linux DEB](https://github.com/Blatmetro-DOS-and-OS/Blatmetro_Linux_DEB) | DEB-сборка | 🔒 Закрытый |
-| Blatmetro NextBot Framework | Модульный фреймворк на GLua для создания NextBot в Garry's Mod | 🚧 В разработке |
-
 ### Браузеры
 
-| Проект | Описание | Доступность |
-|---|---|---|
-| [Blatmetro Browser Chromium](https://github.com/Blatmetro-DOS-and-OS/Blatmetro-Browser-Chromium) | Браузер на базе Chromium | 🌐 Открытый |
-| [Blatmetro Browser Gecko](https://github.com/Blatmetro-DOS-and-OS/Blatmetro-Browser-Gecko) | Браузер на движке Gecko с собственным интерфейсом Blatmetro | 🌐 Открытый |
+| Проект | Описание | Доступность | Версия | Статус |
+|---|---|---|---|---|
+| [Blatmetro Browser Chromium](https://github.com/Blatmetro-DOS-and-OS/Blatmetro-Browser-Chromium) | Браузер на базе Chromium | 🌐 Открытый | [0.4.8](https://github.com/Blatmetro-DOS-and-OS/Blatmetro-Browser-Chromium/releases/tag/0.4.8) | ✅ Обновлён |
+| [Blatmetro Browser Gecko](https://github.com/Blatmetro-DOS-and-OS/Blatmetro-Browser-Gecko) | Браузер на движке Gecko с собственным интерфейсом Blatmetro | 🌐 Открытый | [0.2.2 Alpha](https://github.com/Blatmetro-DOS-and-OS/Blatmetro-Browser-Gecko/tree/v0.2.2-alpha) | 🚧 В активной разработке |
+
+### Другие проекты
+
+| Проект | Описание | Доступность | Версия | Статус |
+|---|---|---|---|---|
+| [Blatmetro DOS](https://github.com/Blatmetro-DOS-and-OS/Blatmetro-DOS) | DOS-подобная операционная система на Rust | 🔒 Закрытый | Не определена | Пока не планируется |
+| [BlatmetroOS](https://github.com/Blatmetro-DOS-and-OS/BlatmetroOS) | Экспериментальная собственная ОС | 🔒 Закрытый | Не определена | Пока не планируется |
+| [BlatFS](https://github.com/Blatmetro-DOS-and-OS/BlatFS) | Разработка собственной файловой системы | 🔒 Закрытый | Не определена | Пока не планируется |
+| [МИ Linux](https://github.com/Blatmetro-DOS-and-OS/MI_Linux) | Linux-проект | 🔒 Закрытый | Не определена | Пока не планируется |
+| [Blatmetro Linux](https://github.com/Blatmetro-DOS-and-OS/Blatmetro_Linux) | Сборка Linux | 🔒 Закрытый | Не определена | Пока не планируется |
+| [Blatmetro Linux DEB](https://github.com/Blatmetro-DOS-and-OS/Blatmetro_Linux_DEB) | DEB-сборка | 🔒 Закрытый | Не определена | Пока не планируется |
+| Blatmetro NextBot Framework | Модульный фреймворк на GLua для создания NextBot в Garry's Mod | 🔒 Закрытый | Не определена | Пока не планируется |
 
 > Доступность указана по текущим настройкам видимости репозиториев GitHub. Закрытые репозитории доступны только пользователям с разрешением.
 

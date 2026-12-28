@@ -25,6 +25,8 @@
 | [МИ Linux](https://github.com/Blatmetro-DOS-and-OS/MI_Linux) | Linux-проект | 🔒 Закрытый | Не определена | Пока не планируется |
 | [Blatmetro Linux](https://github.com/Blatmetro-DOS-and-OS/Blatmetro_Linux) | Сборка Linux | 🔒 Закрытый | Не определена | Пока не планируется |
 | [Blatmetro Linux DEB](https://github.com/Blatmetro-DOS-and-OS/Blatmetro_Linux_DEB) | DEB-сборка | 🔒 Закрытый | Не определена | Пока не планируется |
+| [Blatmetro Linux RPM](https://github.com/Blatmetro-DOS-and-OS/Blatmetro_Linux_RPM) | RPM-сборка | 🔒 Закрытый | Не определена | Пока не планируется |
+| [Blatmetro Linux AUR](https://github.com/Blatmetro-DOS-and-OS/Blatmetro_Linux_AUR) | Рецепты сборки пакетов для AUR | 🔒 Закрытый | Не определена | Пока не планируется |
 | [Blatmetro NextBot Framework](https://github.com/Blatmetro-DOS-and-OS/Nextbot_gmod) | Модульный фреймворк на GLua для создания NextBot в Garry's Mod | 🌐 Открытый | 1.0 | ✅ Вышел |
 
 > Доступность указана по текущим настройкам видимости репозиториев GitHub. Закрытые репозитории доступны только пользователям с разрешением.

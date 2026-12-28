@@ -12,6 +12,8 @@
 |---|---|---|---|---|
 | [Blatmetro Browser Chromium](https://github.com/Blatmetro-DOS-and-OS/Blatmetro-Browser-Chromium) | Браузер на базе Chromium | 🌐 Открытый | [0.4.8](https://github.com/Blatmetro-DOS-and-OS/Blatmetro-Browser-Chromium/releases/tag/0.4.8) | ✅ Обновлён |
 | [Blatmetro Browser Gecko](https://github.com/Blatmetro-DOS-and-OS/Blatmetro-Browser-Gecko) | Браузер на движке Gecko с собственным интерфейсом Blatmetro | 🌐 Открытый | [0.2.2 Alpha](https://github.com/Blatmetro-DOS-and-OS/Blatmetro-Browser-Gecko/tree/v0.2.2-alpha) | 🚧 В активной разработке |
+| [Blatmetro Browser](https://github.com/Blatmetro-DOS-and-OS/Blatmetro-Browser) | Браузер на собственном движке BlatNET Engine | 🔒 Закрытый | Не определена | Пока не планируется |
+| [BlatNET Engine](https://github.com/Blatmetro-DOS-and-OS/BlatNET_Engine) | Собственный браузерный движок на Rust | 🔒 Закрытый | Не определена | Пока не планируется |
 
 ### Другие проекты
 
@@ -26,6 +28,13 @@
 | [Blatmetro NextBot Framework](https://github.com/Blatmetro-DOS-and-OS/Nextbot_gmod) | Модульный фреймворк на GLua для создания NextBot в Garry's Mod | 🌐 Открытый | 1.0 | ✅ Вышел |
 
 > Доступность указана по текущим настройкам видимости репозиториев GitHub. Закрытые репозитории доступны только пользователям с разрешением.
+
+## 🌐 Архитектура Blatmetro Browser на BlatNET Engine
+
+| Компонент | Репозиторий | Назначение |
+|---|---|---|
+| Браузер | [Blatmetro Browser](https://github.com/Blatmetro-DOS-and-OS/Blatmetro-Browser) | Интерфейс, управление вкладками и навигация |
+| Движок | [BlatNET Engine](https://github.com/Blatmetro-DOS-and-OS/BlatNET_Engine) | Разбор HTML и CSS, расчёт расположения элементов и отрисовка страниц |
 
 ## 🧱 Архитектура Blatmetro DOS
 
